@@ -1,1 +1,4 @@
-Welcome to the DS wiki!
+# Ringkasan Harian
+
+List:
+1. 
